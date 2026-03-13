@@ -159,7 +159,7 @@ async function main() {
       }
     }
 
-    log.success(`\nProject created at ${projectPath}`);
+    log.info(`\nProject created at ${projectPath}`);
 
     console.log("\nNext steps:");
     console.log(`  cd ${projectName}`);
