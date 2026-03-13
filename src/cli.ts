@@ -6,6 +6,8 @@ import { log, promptConfirm } from "./utils";
 import path from "path";
 
 async function main() {
+  credit();
+
   const args: string[] = process.argv.slice(2);
   const projectName: string = args[0];
   const isWindows = process.platform === "win32";
@@ -171,6 +173,19 @@ async function main() {
 
     process.exit(1);
   }
+}
+
+function credit() {
+  process.stdout.write("\x1Bc");
+
+  log.info(`
+                   
+ _____ _____ _____ 
+│   │ │  _  │     │   by: https://github.com/fersonull
+│ │ │ │   __│ │ │ │
+│_│___│__│  │_│_│_│
+                                                
+`);
 }
 
 main();
