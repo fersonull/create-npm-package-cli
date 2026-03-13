@@ -1,6 +1,6 @@
 {
   "name": "@fersonull/create-npm",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Automated project scaffolding tool",
   "main": "dist/cli.js",
   "bin": {
