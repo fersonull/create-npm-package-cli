@@ -11,5 +11,5 @@ A production-ready scaffolding tool for setting up NPM projects.
 npm create @fersonull/npm@latest <project-name>
 
 # Alternative: Using npx directly
-npx @fersonull/create-npm@latest <project-name>
+npx create-npm <project-name>
 ```
