@@ -1,5 +1,5 @@
 {
-  "name": "create-npm",
+  "name": "@fersonull/create-npm",
   "version": "1.0.0",
   "description": "Automated project scaffolding tool",
   "main": "dist/cli.js",
@@ -14,6 +14,11 @@
   "author": {
     "name": "Jasfer Monton"
   },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^20.0.0",
