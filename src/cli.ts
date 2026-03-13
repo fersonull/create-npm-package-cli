@@ -153,11 +153,11 @@ async function main() {
           "Dependency installation failed. You can manually install it later.",
         );
       } else {
-        log.success("\nDependencies installed successfully.");
+        log.success("Dependencies installed successfully.");
       }
     }
 
-    log.info(`\nProject created at ${projectPath}`);
+    log.info(`Project created at ${projectPath}`);
 
     console.log("\nNext steps:");
     console.log(`  cd ${projectName}`);
