@@ -1,0 +1,22 @@
+{
+  "name": "create-npm",
+  "version": "1.0.0",
+  "description": "Automated project scaffolding tool",
+  "main": "dist/cli.js",
+  "bin": {
+    "create-npm": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "npm run build && node ./dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "author": {
+    "name": "Jasfer Monton"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
