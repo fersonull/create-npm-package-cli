@@ -2,20 +2,18 @@
 
 import { spawnSync } from "child_process";
 import { mkdirSync, existsSync, writeFileSync, rmSync } from "fs";
-import { log, promptConfirm } from "./utils";
+import { log, promptArgs, promptConfirm } from "./utils";
 import path from "path";
 
 async function main() {
   credit();
 
   const args: string[] = process.argv.slice(2);
-  const projectName: string = args[0];
+  let projectName: string = args[0];
   const isWindows = process.platform === "win32";
 
   if (!projectName) {
-    log.error("Please provide a package name as an argument.");
-    log.info("Usage: npx create-npm <project-name>");
-    process.exit(1);
+    projectName = await promptArgs("Enter project name");
   }
 
   if (!/^[a-zA-Z0-9-_]+$/.test(projectName)) {
