@@ -86,34 +86,36 @@ async function main() {
       },
     };
 
-    const gitIgnoreContent = `
-  # Dependencies
-  node_modules/
-  .pnpm-store/
+    const gitIgnoreContent = [
+      "# Dependencies",
+      "node_modules/",
+      ".pnpm-store/",
+      "",
+      "# Build",
+      "dist/",
+      "build/",
+      "",
+      "# Environment and Secrets",
+      ".env",
+      ".env.local",
+      ".env.*.local",
+      "",
+      "# Logs",
+      "npm-debug.log*",
+      "yarn-debug.log*",
+      "yarn-error.log*",
+      "",
+      "# System Files",
+      ".DS_Store",
+      "Thumbs.db",
+      "",
+      "# IDEs",
+      ".vscode/",
+      ".idea/",
+      "*.swp",
+    ].join("\n");
 
-  # Build
-  dist/
-  build/
-
-  # Environment and Secrets
-  .env
-  .env.local
-  .env.*.local
-  
-  # Logs
-  npm-debug.log*
-  yarn-debug.log*
-  yarn-error.log*
-  
-  # System Files
-  .DS_Store
-  Thumbs.db
-  
-  # IDEs
-  .vscode/
-  .idea/
-  *.swp
-  `;
+    console.log(gitIgnoreContent);
 
     writeFileSync(
       path.join(projectPath, "package.json"),
